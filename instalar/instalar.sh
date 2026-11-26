@@ -14,7 +14,7 @@ while [ $# -gt 0 ]; do
     --forcar-cpu) FORCAR_CPU=1; shift ;;
     --simular|--dry-run) SIMULAR=1; shift ;;
     -h|--help) sed -n '2,5p' "$0"; exit 0 ;;
-    *) echo "opção desconhecida: $1" >&2; exit 2 ;;
+    *) echo "opçêo desconhecida: $1" >&2; exit 2 ;;
   esac
 done
 
@@ -64,7 +64,7 @@ elif [ "$SO" = "Linux" ]; then
 fi
 
 if [ -z "$GPU" ]; then
-  erro "Não achei GPU (NVIDIA, AMD com ROCm) nem Apple Silicon."
+  erro "Nêo achei GPU (NVIDIA, AMD com ROCm) nem Apple Silicon."
   echo "    Tem placa NVIDIA? Instale o driver primeiro: o comando nvidia-smi tem de funcionar."
   echo "    O Jarvis Local precisa de GPU ou memória unificada para conversar por voz."
   echo "    Em CPU (ex.: VPS comum) o cérebro responde a 2–5 palavras por segundo. Veja REQUISITOS.md."
@@ -151,7 +151,7 @@ fi
 RESUMO="{\"gpu\": \"$GPU\", \"memoria_gb\": $MEM_GB, \"cerebro\": \"$MODELO\", \"cerebro_rapido\": \"$RAPIDO\", \"ollama\": \"http://localhost:11434/v1\", \"voz\": \"http://127.0.0.1:3900\", \"python\": \"$PASTA/venv/bin/python\"}"
 titulo "Pronto"
 if [ "$SIMULAR" = 1 ]; then
-  ok "Simulação: nada foi instalado nem gravado. O resumo seria:"
+  ok "Simulaçêo: nada foi instalado nem gravado. O resumo seria:"
   echo "    $RESUMO"
 else
   mkdir -p "$PASTA"; printf '%s\n' "$RESUMO" > "$PASTA/minha-maquina.json"

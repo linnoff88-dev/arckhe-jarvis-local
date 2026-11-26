@@ -173,14 +173,14 @@
   <figure class="wide"><img src="assets/banner-grade.jpg" alt="As seis peças: GPU, Ollama, voz clonada, Whisper, galáxia de notas, sem internet" loading="lazy"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧠 Cérebro</h3><p>O <b>Ollama</b> roda um modelo de IA aberto (Qwen, Gemma, gpt-oss) na sua placa de vídeo e responde a partir das suas notas.</p></div>
-    <div class="card"><h3>🗣️ Voz</h3><p>O <b>VoiceStudio</b> clona a sua voz a partir de 10–20 segundos de gravação. O motor VoxCPM2 fala português.</p></div>
+    <div class="card"><h3>🗣️ Voz</h3><p>O <b>VoiceStudio</b> clona a sua voz a partir de 10–20 segundos de gravaçêo. O motor VoxCPM2 fala português.</p></div>
     <div class="card"><h3>👂 Ouvidos</h3><p>O <b>Whisper</b> transcreve o que você fala ali mesmo. Você diz "Jarvis", ele escuta; diz "para", ele se cala.</p></div>
   </div>
 </div></section>
 
 <section id="gpu"><div class="wrap">
   <span class="chip">Leia antes · requisito</span>
-  <h2>Roda em <span class="amb">GPU</span>. Não em VPS comum.</h2>
+  <h2>Roda em <span class="amb">GPU</span>. Nêo em VPS comum.</h2>
   <p class="sub">Cérebro, voz e ouvidos ficam na memória ao mesmo tempo, e o cérebro é o maior. O que decide tudo é quanta memória o modelo enxerga: a VRAM da placa NVIDIA ou a memória unificada do Mac e dos mini PCs de IA.</p>
   <figure class="wide"><img src="assets/secao-gpu.jpg" alt="Placa de vídeo e chip de memória com luz dourada formando um cérebro" loading="lazy"></figure>
   <div class="grid g2">
@@ -189,11 +189,11 @@
       <p>Mac com Apple Silicon (16 GB+, ideal 32 GB)<br>PC com placa NVIDIA (12 GB+ de VRAM, ideal 16–32 GB)<br>Mini PC de memória unificada (AMD Ryzen AI Max+, NVIDIA DGX Spark)</p>
     </div>
     <div class="card">
-      <h3 class="no">✗ Não serve para conversar por voz</h3>
+      <h3 class="no">✗ Nêo serve para conversar por voz</h3>
       <p>VPS / servidor na nuvem sem GPU<br>Notebook de 8 GB sem placa de vídeo<br>Placa com menos de 12 GB de VRAM (só conversa simples)</p>
     </div>
   </div>
-  <div class="warn"><b>Por que não numa VPS?</b> Uma VPS comum tem 2–4 vCPU e 4–16 GB de RAM. Um modelo de 9B nem cabe em 4 GB, e na CPU responde a 2–5 palavras por segundo: lento demais para conversa. O instalador confere a sua máquina e <b>para com uma explicação</b> quando não acha GPU.</div>
+  <div class="warn"><b>Por que nêo numa VPS?</b> Uma VPS comum tem 2–4 vCPU e 4–16 GB de RAM. Um modelo de 9B nem cabe em 4 GB, e na CPU responde a 2–5 palavras por segundo: lento demais para conversa. O instalador confere a sua máquina e <b>para com uma explicaçêo</b> quando nêo acha GPU.</div>
 
   <h3 style="margin:40px 0 6px">Qual cérebro para qual memória</h3>
   <p class="mut" style="margin:0 0 14px">Tamanho do download de cada modelo (4 bits, biblioteca do Ollama, 04/11/2026). O instalador escolhe sozinho até o <code>gpt-oss:120b</code>; o último da lista você escolhe com <code>--modelo</code>. Deixe ~30% livre: a voz e os dois Whisper ocupam, por estimativa, uns 4–6 GB a mais na mesma placa.</p>
@@ -203,7 +203,7 @@
     <div class="bar"><span class="m">32 GB</span><span class="t"><i style="width:22%"></i></span><code>qwen3.8:27b · 18 GB</code></div>
     <div class="bar"><span class="m">64 GB</span><span class="t"><i style="width:25%"></i></span><code>gemma4:31b · ~20 GB</code></div>
     <div class="bar"><span class="m">96–128 GB</span><span class="t"><i style="width:80%"></i></span><code>gpt-oss:120b · 65 GB</code></div>
-    <div class="bar"><span class="m">128 GB+</span><span class="t"><i style="width:100%"></i></span><code>qwen3.5:122b-a10b · 81 GB · à mão</code></div>
+    <div class="bar"><span class="m">128 GB+</span><span class="t"><i style="width:100%"></i></span><code>qwen3.5:122b-a10b · 81 GB · à mêo</code></div>
   </div>
   <p class="mut" style="margin-top:14px;font-size:.9rem">Também cabem: <code>gpt-oss:20b</code> (14 GB, rápido), <code>gemma4:26b-a4b</code> (16–19 GB), <code>llama4:scout</code> (67 GB). Tags terminadas em <code>-cloud</code> rodam na nuvem do Ollama: o instalador recusa. Tabela completa em <a href="https://github.com/inematds/jarvis-local/blob/main/MODELOS.md" target="_blank" rel="noopener">MODELOS.md</a>.</p>
 </div></section>
@@ -261,7 +261,7 @@
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
-    <h3>Simule a instalação</h3>
+    <h3>Simule a instalaçêo</h3>
     <p>Mostra a GPU, a memória e o modelo que vai ser escolhido, sem instalar nada. Sem GPU, ele para e explica.</p>
 <pre><span class="c"># Mac ou Linux</span>
 <span class="k">bash instalar/instalar.sh --simular</span>
@@ -271,16 +271,16 @@
 
   <div class="step"><div class="b">3</div><div>
     <h3>Instale os três motores</h3>
-    <p>O mesmo comando sem a simulação: Ollama + o modelo da sua memória, Whisper (faster-whisper ou mlx-whisper) e VoiceStudio. Para escolher o modelo à mão: <code>--modelo qwen3.8:27b</code>.</p>
+    <p>O mesmo comando sem a simulaçêo: Ollama + o modelo da sua memória, Whisper (faster-whisper ou mlx-whisper) e VoiceStudio. Para escolher o modelo à mêo: <code>--modelo qwen3.8:27b</code>.</p>
 <pre><span class="k">bash instalar/instalar.sh</span>                  <span class="c"># Mac ou Linux</span>
 <span class="k">bash instalar/instalar.sh --modelo gemma4:12b</span>  <span class="c"># forçar um modelo</span>
 <span class="k">powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1</span>  <span class="c"># Windows</span></pre>
-    <p>Na placa NVIDIA ele também instala as bibliotecas CUDA do Whisper (cuBLAS e cuDNN). No fim, grava em <code>~/.jarvis-local/minha-maquina.json</code> a tag do cérebro e o Python que os prompts vão usar.</p>
+    <p>Na placa NVIDIA ele também instala as bibliotecas CUDA do Whisper (cuBLAS e cuDNN). No fim, grava em <code>~/.jarvis-local/minha-maquina.json</code> a tag do cérebro e o Python que os prompts vêo usar.</p>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
     <h3>Crie a voz</h3>
-    <p>No VoiceStudio: <b>Model Catalogue</b> → instale o <b>VoxCPM2</b> (fala português, licença Apache-2.0) e selecione. Depois <b>Profiles → New → Clone</b> com 10–20 s da SUA voz, sem música nem eco, e dê o nome <b>Jarvis</b>. O VoiceStudio é um app com tela; anote a versão que funcionou e não atualize no meio do projeto. No Linux, abra com <code>~/.local/bin/VoiceStudio</code> (é um AppImage: no Ubuntu 24.04 precisa de <code>sudo apt install -y libfuse2t64</code>, no 22.04 de <code>libfuse2</code>). No primeiro uso ele baixa o próprio motor e demora.</p>
+    <p>No VoiceStudio: <b>Model Catalogue</b> → instale o <b>VoxCPM2</b> (fala português, licença Apache-2.0) e selecione. Depois <b>Profiles → New → Clone</b> com 10–20 s da SUA voz, sem música nem eco, e dê o nome <b>Jarvis</b>. O VoiceStudio é um app com tela; anote a versêo que funcionou e nêo atualize no meio do projeto. No Linux, abra com <code>~/.local/bin/VoiceStudio</code> (é um AppImage: no Ubuntu 24.04 precisa de <code>sudo apt install -y libfuse2t64</code>, no 22.04 de <code>libfuse2</code>). No primeiro uso ele baixa o próprio motor e demora.</p>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
@@ -307,7 +307,7 @@
 
   <div class="step"><div class="b">8</div><div>
     <h3>Use</h3>
-    <p>"Jarvis, o que eu anotei sobre o cliente X?" · "Jarvis, anota que a reunião mudou para quinta." · "Muda para o grande." · "Tudo local."</p>
+    <p>"Jarvis, o que eu anotei sobre o cliente X?" · "Jarvis, anota que a reuniêo mudou para quinta." · "Muda para o grande." · "Tudo local."</p>
   </div></div>
 </div></section>
 
@@ -318,7 +318,7 @@
   <div class="grid g4">
     <div class="card pcard"><span class="num">01</span><h3>Galáxia e cérebro</h3><p>Galáxia 3D das suas notas + perguntas respondidas pelo modelo local.</p><a href="https://github.com/inematds/jarvis-local/blob/main/prompts/01-galaxia-e-cerebro.md" target="_blank" rel="noopener">abrir →</a></div>
     <div class="card pcard"><span class="num">02</span><h3>Voz clonada</h3><p>Cada resposta falada na sua voz, em blocos de frases inteiras.</p><a href="https://github.com/inematds/jarvis-local/blob/main/prompts/02-voz-clonada.md" target="_blank" rel="noopener">abrir →</a></div>
-    <div class="card pcard"><span class="num">03</span><h3>Ouvidos locais</h3><p>"Jarvis" para chamar, "para" para interromper, áudio que não sai da sala.</p><a href="https://github.com/inematds/jarvis-local/blob/main/prompts/03-ouvidos-locais.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">03</span><h3>Ouvidos locais</h3><p>"Jarvis" para chamar, "para" para interromper, áudio que nêo sai da sala.</p><a href="https://github.com/inematds/jarvis-local/blob/main/prompts/03-ouvidos-locais.md" target="_blank" rel="noopener">abrir →</a></div>
     <div class="card pcard"><span class="num">04</span><h3>Personalidade enxuta</h3><p>Um personagem que cabe num modelo pequeno, com prompt curto e rápido.</p><a href="https://github.com/inematds/jarvis-local/blob/main/prompts/04-personalidade-enxuta.md" target="_blank" rel="noopener">abrir →</a></div>
     <div class="card pcard"><span class="num">05</span><h3>Memória que cresce</h3><p>"Anota que…" vira nota nova na galáxia, ao vivo.</p><a href="https://github.com/inematds/jarvis-local/blob/main/prompts/05-memoria-que-cresce.md" target="_blank" rel="noopener">abrir →</a></div>
     <div class="card pcard"><span class="num">06</span><h3>Trocar de cérebro</h3><p>Local, grande ou nuvem (opcional), por voz, com selo na tela.</p><a href="https://github.com/inematds/jarvis-local/blob/main/prompts/06-troca-de-cerebro.md" target="_blank" rel="noopener">abrir →</a></div>
@@ -329,7 +329,7 @@
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Como fica</span>
-  <h2>A galáxia que responde e a casa que não vaza</h2>
+  <h2>A galáxia que responde e a casa que nêo vaza</h2>
   <p class="sub">Duas cenas que o kit entrega: a resposta voando até a nota de onde veio, e o assistente funcionando com a internet desligada.</p>
   <div class="ex">
     <figure><img src="assets/secao-galaxia.jpg" alt="Galáxia 3D de notas com uma nota em destaque" loading="lazy"><figcaption>Prompts 01 e 05: cada nota é uma estrela; a câmera voa até a nota usada na resposta, e "anota que…" faz nascer uma estrela nova.</figcaption></figure>
@@ -341,9 +341,9 @@
   <span class="chip">Cuidados e próximos passos</span>
   <h2>Antes de colocar no dia a dia</h2>
   <p class="sub">O que o kit ensina a fazer certo, e para onde ir depois.</p>
-  <div class="phase"><div class="tag">Voz</div><div class="d"><strong>Clone só a sua voz</strong><span>Ou a de quem autorizou. Clonar voz famosa para algo público é problema jurídico, não técnico.</span></div></div>
+  <div class="phase"><div class="tag">Voz</div><div class="d"><strong>Clone só a sua voz</strong><span>Ou a de quem autorizou. Clonar voz famosa para algo público é problema jurídico, nêo técnico.</span></div></div>
   <div class="phase"><div class="tag">Versões</div><div class="d"><strong>Fixe modelo e motor</strong><span>"Latest" é como um assistente que funcionava quebra numa terça-feira. O config.json guarda a tag exata.</span></div></div>
-  <div class="phase"><div class="tag">Nuvem</div><div class="d"><strong>Opcional, e só quando você pedir</strong><span>"Muda para a nuvem" usa o CLI que você já assina (Claude Code ou Codex) ou um endpoint com a SUA chave. O padrão é local.</span></div></div>
+  <div class="phase"><div class="tag">Nuvem</div><div class="d"><strong>Opcional, e só quando você pedir</strong><span>"Muda para a nuvem" usa o CLI que você já assina (Claude Code ou Codex) ou um endpoint com a SUA chave. O padrêo é local.</span></div></div>
   <div class="phase"><div class="tag">Depois</div><div class="d"><strong>Um cérebro maior lado a lado</strong><span>Com memória sobrando, ponha um modelo de 27B ou 120B na prateleira e pergunte as mesmas 5 coisas aos dois: a diferença mostra o que a memória extra compra.</span></div></div>
 </div></section>
 

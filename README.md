@@ -1,4 +1,4 @@
-﻿# Jarvis Local â€” seu assistente de voz 100% na sua mÃ¡quina
+ï»¿# Jarvis Local ê¢â¬â seu assistente de voz 100% na sua mêÂ¡quina
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,93 +8,93 @@
 
 [![Jarvis Local](guia/assets/banner.jpg)](https://inematds.github.io/jarvis-local/guia/)
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-## O que Ã©
+## O que êÂ©
 
-O Jarvis Local Ã© um kit aberto do INEMA para montar um assistente pessoal que vocÃª chama pela voz ("Jarvis, â€¦") e que roda inteiro no seu computador: o cÃ©rebro (um modelo de IA aberto no Ollama), a voz clonada (VoiceStudio) e os ouvidos (Whisper). Ele responde a partir das suas prÃ³prias notas, mostradas numa galÃ¡xia 3D, e anota coisas novas quando vocÃª pede. Sem assinatura, sem conta de API e sem mandar o Ã¡udio para fora. **Precisa de GPU** (placa NVIDIA, Mac com Apple Silicon ou mini PC de memÃ³ria unificada) e do Claude Code ou Codex para construir, uma vez, com os 8 prompts do kit.
+O Jarvis Local êÂ© um kit aberto do INEMA para montar um assistente pessoal que vocêÂª chama pela voz ("Jarvis, ê¢â¬Â¦") e que roda inteiro no seu computador: o cêÂ©rebro (um modelo de IA aberto no Ollama), a voz clonada (VoiceStudio) e os ouvidos (Whisper). Ele responde a partir das suas prêÂ³prias notas, mostradas numa galêÂ¡xia 3D, e anota coisas novas quando vocêÂª pede. Sem assinatura, sem conta de API e sem mandar o êÂ¡udio para fora. **Precisa de GPU** (placa NVIDIA, Mac com Apple Silicon ou mini PC de memêÂ³ria unificada) e do Claude Code ou Codex para construir, uma vez, com os 8 prompts do kit.
 
-## ðŸ“– Guia de uso
+## ê°Å¸ââ Guia de uso
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/jarvis-local/guia/**
 
-ðŸŽ¬ VÃ­deo: https://www.youtube.com/shorts/dCPinV8Djn0
+ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/shorts/dCPinV8Djn0
 
-## âš ï¸ Roda em GPU â€” leia antes
+## ê¢Å¡Â ê¯Â¸Â Roda em GPU ê¢â¬â leia antes
 
-| Roda bem | NÃ£o serve para conversar por voz |
+| Roda bem | NêÂ£o serve para conversar por voz |
 |---|---|
 | Mac com Apple Silicon (16 GB+, ideal 32 GB) | VPS / servidor na nuvem sem GPU |
-| PC com placa NVIDIA (12 GB+ de VRAM, ideal 16â€“32 GB) | Notebook de 8 GB sem placa de vÃ­deo |
-| Mini PC de memÃ³ria unificada (AMD Ryzen AI Max+, NVIDIA DGX Spark) | Placa com menos de 12 GB de VRAM (sÃ³ conversa simples) |
+| PC com placa NVIDIA (12 GB+ de VRAM, ideal 16ê¢â¬â32 GB) | Notebook de 8 GB sem placa de vêÂ­deo |
+| Mini PC de memêÂ³ria unificada (AMD Ryzen AI Max+, NVIDIA DGX Spark) | Placa com menos de 12 GB de VRAM (sêÂ³ conversa simples) |
 
-Sem GPU, o cÃ©rebro responde a 2â€“5 palavras por segundo â€” lento demais para conversa. O instalador confere sozinho e para com uma explicaÃ§Ã£o. Detalhes em [REQUISITOS.md](REQUISITOS.md).
+Sem GPU, o cêÂ©rebro responde a 2ê¢â¬â5 palavras por segundo ê¢â¬â lento demais para conversa. O instalador confere sozinho e para com uma explicaêÂ§êÂ£o. Detalhes em [REQUISITOS.md](REQUISITOS.md).
 
-## Qual cÃ©rebro para qual mÃ¡quina
+## Qual cêÂ©rebro para qual mêÂ¡quina
 
-| MemÃ³ria (unificada ou VRAM) | CÃ©rebro que o instalador baixa |
+| MemêÂ³ria (unificada ou VRAM) | CêÂ©rebro que o instalador baixa |
 |---|---|
 | 16 GB | `qwen3.5:9b` |
 | 24 GB | `gemma4:12b` |
 | 32 GB | `qwen3.8:27b` |
 | 64 GB | `gemma4:31b` |
-| 96 GB ou mais | `gpt-oss:120b` (+ `qwen3.5:9b` para conversa rÃ¡pida) |
+| 96 GB ou mais | `gpt-oss:120b` (+ `qwen3.5:9b` para conversa rêÂ¡pida) |
 
-Tabela completa (gpt-oss:20b, gemma4:26b-a4b, llama4:scout, qwen3.5:122b-a10bâ€¦) em [MODELOS.md](MODELOS.md).
+Tabela completa (gpt-oss:20b, gemma4:26b-a4b, llama4:scout, qwen3.5:122b-a10bê¢â¬Â¦) em [MODELOS.md](MODELOS.md).
 
-## O processo, do inÃ­cio ao fim
+## O processo, do inêÂ­cio ao fim
 
-ðŸ§  = vocÃª no Claude Code/Codex (uma vez) Â· ðŸ™‹ = vocÃª, Ã  mÃ£o Â· âš™ï¸ = script do kit Â· ðŸ—£ï¸ = vocÃª usando o assistente
+ê°Å¸Â§Â  = vocêÂª no Claude Code/Codex (uma vez) êÂ· ê°Å¸â¢â¹ = vocêÂª, êÂ  mêÂ£o êÂ· ê¢Å¡â¢ê¯Â¸Â = script do kit êÂ· ê°Å¸âÂ£ê¯Â¸Â = vocêÂª usando o assistente
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 0 | PrÃ©-requisitos | Python 3.10+ e curl; no Ubuntu/Debian `sudo apt install -y python3-venv curl` (o instalador confere e avisa) | ðŸ™‹ |
-| 1 | Baixar o kit | `git clone https://github.com/inematds/jarvis-local.git && cd jarvis-local` | âš™ï¸ |
-| 2 | Simular a instalaÃ§Ã£o | `bash instalar/instalar.sh --simular` (Mac/Linux) ou `powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1 -Simular` (Windows): mostra a GPU, a memÃ³ria e o modelo escolhido, sem instalar nada | âš™ï¸ |
-| 3 | Instalar os 3 motores | o mesmo comando sem `--simular`: Ollama + modelo, Whisper (faster-whisper ou mlx-whisper; na NVIDIA, com cuBLAS/cuDNN) e VoiceStudio; grava `~/.jarvis-local/minha-maquina.json` com a tag do cÃ©rebro e o Python do kit | âš™ï¸ |
-| 4 | Criar a voz | no VoiceStudio: instale o motor **VoxCPM2** (fala portuguÃªs, Apache-2.0) e clone a SUA voz num perfil chamado **Jarvis** (10â€“20 s, sem eco) | ðŸ™‹ |
-| 5 | Verificar | `python3 instalar/verificar.py` â†’ cÃ©rebro âœ“ (com o tempo de resposta), ouvidos âœ“, voz âœ“ | âš™ï¸ |
-| 6 | Construir | abra o Claude Code (ou Codex) numa pasta vazia e cole os prompts **01 â†’ 08** em ordem, um por vez, esperando cada um terminar e se provar | ðŸ§  |
-| 7 | Medir | o prompt 07 cria `verificar_tudo.py`: ouvir X s Â· pensar Y s Â· falar Z s na SUA mÃ¡quina | âš™ï¸ |
-| 8 | Provar | o prompt 08 roda o teste sem internet: desligue o Wi-Fi, pergunte, e a lista de conexÃµes externas tem que sair vazia | âš™ï¸ |
-| 9 | Usar | "Jarvis, â€¦" para perguntar Ã s suas notas; "anota queâ€¦" para guardar; "muda para o grande" para trocar de cÃ©rebro | ðŸ—£ï¸ |
+| 0 | PrêÂ©-requisitos | Python 3.10+ e curl; no Ubuntu/Debian `sudo apt install -y python3-venv curl` (o instalador confere e avisa) | ê°Å¸â¢â¹ |
+| 1 | Baixar o kit | `git clone https://github.com/inematds/jarvis-local.git && cd jarvis-local` | ê¢Å¡â¢ê¯Â¸Â |
+| 2 | Simular a instalaêÂ§êÂ£o | `bash instalar/instalar.sh --simular` (Mac/Linux) ou `powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1 -Simular` (Windows): mostra a GPU, a memêÂ³ria e o modelo escolhido, sem instalar nada | ê¢Å¡â¢ê¯Â¸Â |
+| 3 | Instalar os 3 motores | o mesmo comando sem `--simular`: Ollama + modelo, Whisper (faster-whisper ou mlx-whisper; na NVIDIA, com cuBLAS/cuDNN) e VoiceStudio; grava `~/.jarvis-local/minha-maquina.json` com a tag do cêÂ©rebro e o Python do kit | ê¢Å¡â¢ê¯Â¸Â |
+| 4 | Criar a voz | no VoiceStudio: instale o motor **VoxCPM2** (fala portuguêÂªs, Apache-2.0) e clone a SUA voz num perfil chamado **Jarvis** (10ê¢â¬â20 s, sem eco) | ê°Å¸â¢â¹ |
+| 5 | Verificar | `python3 instalar/verificar.py` ê¢â â cêÂ©rebro ê¢Åâ (com o tempo de resposta), ouvidos ê¢Åâ, voz ê¢Åâ | ê¢Å¡â¢ê¯Â¸Â |
+| 6 | Construir | abra o Claude Code (ou Codex) numa pasta vazia e cole os prompts **01 ê¢â â 08** em ordem, um por vez, esperando cada um terminar e se provar | ê°Å¸Â§Â  |
+| 7 | Medir | o prompt 07 cria `verificar_tudo.py`: ouvir X s êÂ· pensar Y s êÂ· falar Z s na SUA mêÂ¡quina | ê¢Å¡â¢ê¯Â¸Â |
+| 8 | Provar | o prompt 08 roda o teste sem internet: desligue o Wi-Fi, pergunte, e a lista de conexêÂµes externas tem que sair vazia | ê¢Å¡â¢ê¯Â¸Â |
+| 9 | Usar | "Jarvis, ê¢â¬Â¦" para perguntar êÂ s suas notas; "anota queê¢â¬Â¦" para guardar; "muda para o grande" para trocar de cêÂ©rebro | ê°Å¸âÂ£ê¯Â¸Â |
 
 ## Os 8 prompts
 
-| # | Prompt | O que constrÃ³i |
+| # | Prompt | O que constrêÂ³i |
 |---|---|---|
-| 01 | [A galÃ¡xia e o cÃ©rebro local](prompts/01-galaxia-e-cerebro.md) | GalÃ¡xia 3D das suas notas + perguntas respondidas pelo modelo local |
+| 01 | [A galêÂ¡xia e o cêÂ©rebro local](prompts/01-galaxia-e-cerebro.md) | GalêÂ¡xia 3D das suas notas + perguntas respondidas pelo modelo local |
 | 02 | [A voz clonada](prompts/02-voz-clonada.md) | Cada resposta falada na sua voz, em blocos sem engasgar |
-| 03 | [Os ouvidos locais](prompts/03-ouvidos-locais.md) | "Jarvis" para chamar, "para" para interromper, Ã¡udio que nÃ£o sai da sala |
-| 04 | [Personalidade enxuta](prompts/04-personalidade-enxuta.md) | Um personagem que cabe num modelo pequeno, com prompt curto e rÃ¡pido |
-| 05 | [MemÃ³ria que cresce](prompts/05-memoria-que-cresce.md) | "Anota queâ€¦" vira nota nova na galÃ¡xia, ao vivo |
-| 06 | [Trocar de cÃ©rebro falando](prompts/06-troca-de-cerebro.md) | Local, grande ou nuvem (opcional) â€” por voz, com selo na tela |
-| 07 | [O verificador](prompts/07-verificador-de-latencia.md) | Testa tudo de verdade e mede o tempo da sua mÃ¡quina |
-| 08 | [O teste sem internet](prompts/08-teste-sem-internet.md) | Prova que nada sai da mÃ¡quina, com o Wi-Fi desligado |
+| 03 | [Os ouvidos locais](prompts/03-ouvidos-locais.md) | "Jarvis" para chamar, "para" para interromper, êÂ¡udio que nêÂ£o sai da sala |
+| 04 | [Personalidade enxuta](prompts/04-personalidade-enxuta.md) | Um personagem que cabe num modelo pequeno, com prompt curto e rêÂ¡pido |
+| 05 | [MemêÂ³ria que cresce](prompts/05-memoria-que-cresce.md) | "Anota queê¢â¬Â¦" vira nota nova na galêÂ¡xia, ao vivo |
+| 06 | [Trocar de cêÂ©rebro falando](prompts/06-troca-de-cerebro.md) | Local, grande ou nuvem (opcional) ê¢â¬â por voz, com selo na tela |
+| 07 | [O verificador](prompts/07-verificador-de-latencia.md) | Testa tudo de verdade e mede o tempo da sua mêÂ¡quina |
+| 08 | [O teste sem internet](prompts/08-teste-sem-internet.md) | Prova que nada sai da mêÂ¡quina, com o Wi-Fi desligado |
 
-## O que tem neste repositÃ³rio
+## O que tem neste repositêÂ³rio
 
 ```
-instalar/instalar.sh     instalador Mac + Linux (detecta GPU e memÃ³ria, escolhe o modelo)
+instalar/instalar.sh     instalador Mac + Linux (detecta GPU e memêÂ³ria, escolhe o modelo)
 instalar/instalar.ps1    instalador Windows (NVIDIA)
-instalar/verificar.py    confere cÃ©rebro, ouvidos e voz, e mede a primeira resposta
-prompts/01..08           os prompts de construÃ§Ã£o (PT; versÃµes em prompts/en e prompts/es)
+instalar/verificar.py    confere cêÂ©rebro, ouvidos e voz, e mede a primeira resposta
+prompts/01..08           os prompts de construêÂ§êÂ£o (PT; versêÂµes em prompts/en e prompts/es)
 config.exemplo.json      modelo do config.json que o assistente usa
-REQUISITOS.md            GPU, memÃ³ria e onde nÃ£o roda
-MODELOS.md               tabela de modelos por mÃ¡quina
-guia/                    pÃ¡gina de guia (PT/EN/ES)
+REQUISITOS.md            GPU, memêÂ³ria e onde nêÂ£o roda
+MODELOS.md               tabela de modelos por mêÂ¡quina
+guia/                    pêÂ¡gina de guia (PT/EN/ES)
 ```
 
 ## Cuidados
 
-- **Clone sÃ³ a sua voz** ou a de quem autorizou. Clonar voz famosa para algo pÃºblico Ã© problema jurÃ­dico, nÃ£o tÃ©cnico.
-- **Fixe versÃµes** (modelo, motor de voz). "Latest" Ã© como um assistente que funcionava quebra numa terÃ§a-feira.
+- **Clone sêÂ³ a sua voz** ou a de quem autorizou. Clonar voz famosa para algo pêÂºblico êÂ© problema jurêÂ­dico, nêÂ£o têÂ©cnico.
+- **Fixe versêÂµes** (modelo, motor de voz). "Latest" êÂ© como um assistente que funcionava quebra numa terêÂ§a-feira.
 - **Tags `-cloud` do Ollama rodam na nuvem**: o instalador recusa.
-- O Claude Code/Codex sÃ³ Ã© usado para **construir**. Depois de pronto, o assistente roda sem eles e sem internet.
+- O Claude Code/Codex sêÂ³ êÂ© usado para **construir**. Depois de pronto, o assistente roda sem eles e sem internet.
 
-## LicenÃ§a
+## LicenêÂ§a
 
-MIT â€” veja [LICENSE](LICENSE). Os modelos e o VoiceStudio tÃªm licenÃ§as prÃ³prias (VoiceStudio: AGPL-3.0; VoxCPM2: Apache-2.0).
+MIT ê¢â¬â veja [LICENSE](LICENSE). Os modelos e o VoiceStudio têÂªm licenêÂ§as prêÂ³prias (VoiceStudio: AGPL-3.0; VoxCPM2: Apache-2.0).
 
 ---
 

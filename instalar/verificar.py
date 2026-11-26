@@ -3,7 +3,7 @@
 
 Uso: python3 instalar/verificar.py [--modelo TAG] [--sem-teste-chat]
 Lê ~/.jarvis-local/minha-maquina.json (gravado pelo instalador) quando existe.
-Sai com código 1 se o cérebro falhar; voz e ouvidos ausentes são só aviso.
+Sai com código 1 se o cérebro falhar; voz e ouvidos ausentes sêo só aviso.
 """
 import argparse, json, os, platform, shutil, subprocess, sys, time, urllib.request
 from pathlib import Path
@@ -70,9 +70,9 @@ def main():
                 else:
                     linha(FALHA, "resposta vazia — o modelo gastou tudo 'pensando'; confira reasoning_effort none")
         else:
-            linha(FALHA, f"modelo {modelo} não está baixado → ollama pull {modelo}")
+            linha(FALHA, f"modelo {modelo} nêo está baixado → ollama pull {modelo}")
     except Exception as e:
-        linha(FALHA, f"Ollama não respondeu ({e.__class__.__name__}) → instale/abra o Ollama")
+        linha(FALHA, f"Ollama nêo respondeu ({e.__class__.__name__}) → instale/abra o Ollama")
 
     print("\nOuvidos (Whisper)")
     venv = PASTA / "venv"
