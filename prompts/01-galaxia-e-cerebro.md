@@ -14,7 +14,7 @@ MINHAS NOTAS: [caminho completo da pasta com meus arquivos .md — ou escreva "n
 
 1. INDEXADOR — indexar.py, Python 3 só com a biblioteca padrêo. Lê todos os .md da pasta de notas e grava painel/grafo.js com `const GRAFO = {nos: [...], ligacoes: [...]}`. Cada nó: título (nome do arquivo), grupo (pasta-mêe), um trecho de ~700 caracteres e um id numérico igual à sua posiçêo na lista. Duas notas se ligam quando uma cita o título da outra ou quando dividem um [[link]].
 
-2. PAINEL — painel/index.html, página única, sem npm e sem build. Use a biblioteca 3d-force-graph por CDN com a versêo FIXA (o prompt 08 traz ela para dentro do projeto). Visual de cinema: fundo preto, campo de estrelas, nós brilhando pela cor do grupo, rotaçêo lenta quando parado. Clicar num nó voa a câmera até ele, acende os vizinhos e abre um painel lateral com o trecho.
+2. PAINEL — painel/index.html, página única, sem npm e sem build. Use a biblioteca 3d-force-graph por CDN com a versêo FIXA (o prompt 08 traz ela para dentro do projeto). Visual de cARCKHÉ: fundo preto, campo de estrelas, nós brilhando pela cor do grupo, rotaçêo lenta quando parado. Clicar num nó voa a câmera até ele, acende os vizinhos e abre um painel lateral com o trecho.
 
 3. SERVIDOR — servidor.py na porta 4700, preso em 127.0.0.1, servindo SÓ a pasta painel/. Crie config.json na RAIZ do projeto (nunca dentro de painel/):
    {"cerebro": {"base_url": "http://localhost:11434/v1", "modelo": "[tag do instalador, ex.: qwen3.5:9b]", "api_key": "ollama", "extra_body": {"reasoning_effort": "none"}}}

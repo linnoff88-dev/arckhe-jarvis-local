@@ -1,16 +1,16 @@
 # Jarvis Local — your 100% on-device voice assistant
 
-[![Jarvis Local](guia/assets/banner-en.jpg)](https://inematds.github.io/jarvis-local/guia/en/)
+[![Jarvis Local](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-Jarvis Local is an open kit from INEMA for building a personal assistant you call by voice (“Jarvis, …”) that runs entirely on your computer: the brain (an open AI model in Ollama), the cloned voice (VoiceStudio), and the ears (Whisper). It answers using your own notes, shown in a 3D galaxy, and adds new notes when you ask. No subscription, no API account, and no sending audio outside your machine. **Requires a GPU** (NVIDIA graphics card, Apple Silicon Mac, or unified-memory mini PC) and Claude Code or Codex to build it once using the kit’s 8 prompts.
+Jarvis Local is an open kit from ARCKHÉ for building a personal assistant you call by voice (“Jarvis, …”) that runs entirely on your computer: the brain (an open AI model in Ollama), the cloned voice (VoiceStudio), and the ears (Whisper). It answers using your own notes, shown in a 3D galaxy, and adds new notes when you ask. No subscription, no API account, and no sending audio outside your machine. **Requires a GPU** (NVIDIA graphics card, Apple Silicon Mac, or unified-memory mini PC) and Claude Code or Codex to build it once using the kit’s 8 prompts.
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://inematds.github.io/jarvis-local/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 🎬 Video: https://www.youtube.com/shorts/dCPinV8Djn0
 
@@ -43,7 +43,7 @@ Full table (gpt-oss:20b, gemma4:26b-a4b, llama4:scout, qwen3.5:122b-a10b…) in 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
 | 0 | Prerequisites | Python 3.10+ and curl; on Ubuntu/Debian, `sudo apt install -y python3-venv curl` (the installer checks and notifies you) | 🙋 |
-| 1 | Download the kit | `git clone https://github.com/inematds/jarvis-local.git && cd jarvis-local` | ⚙️ |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/jarvis-local.git && cd jarvis-local` | ⚙️ |
 | 2 | Simulate the installation | `bash instalar/instalar.sh --simular` (Mac/Linux) or `powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1 -Simular` (Windows): shows the GPU, memory, and selected model without installing anything | ⚙️ |
 | 3 | Install the 3 engines | Same command without `--simular`: Ollama + model, Whisper (faster-whisper or mlx-whisper; with cuBLAS/cuDNN on NVIDIA), and VoiceStudio; saves `~/.jarvis-local/minha-maquina.json` with the brain tag and kit Python | ⚙️ |
 | 4 | Create the voice | In VoiceStudio: install the **VoxCPM2** engine (speaks Portuguese, Apache-2.0) and clone YOUR voice in a profile called **Jarvis** (10–20 s, no echo) | 🙋 |
@@ -92,4 +92,4 @@ MIT — see [LICENSE](LICENSE). The models and VoiceStudio have their own licens
 
 ---
 
-Made by **[INEMA.CLUB](https://inema.club)**.
+Made by **[ARCKHÉ AI](https://ARCKHÉ AI)**.
