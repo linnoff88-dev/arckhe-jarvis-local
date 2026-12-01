@@ -1,6 +1,6 @@
 # Jarvis Local — seu assistente de voz 100% na sua máquina
 
-[![Jarvis Local](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jarvis-local/guia/)
+[![Jarvis Local](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jarvis-local/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -92,4 +92,4 @@ MIT — veja [LICENSE](LICENSE). Os modelos e o VoiceStudio têm licenças próp
 
 ---
 
-Feito pelo **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jarvis-local)**.
+Feito pelo **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jarvis-local/guia/index.html)**.
