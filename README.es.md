@@ -45,7 +45,7 @@ Tabla completa (gpt-oss:20b, gemma4:26b-a4b, llama4:scout, qwen3.5:122b-a10b…)
 | 0 | Requisitos previos | Python 3.10+ y curl; en Ubuntu/Debian, `sudo apt install -y python3-venv curl` (el instalador lo comprueba y avisa) | 🙋 |
 | 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/jarvis-local.git && cd jarvis-local` | ⚙️ |
 | 2 | Simular la instalación | `bash instalar/instalar.sh --simular` (Mac/Linux) o `powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1 -Simular` (Windows): muestra la GPU, la memoria y el modelo elegido, sin instalar nada | ⚙️ |
-| 3 | Instalar los 3 motores | El mismo comando sin `--simular`: Ollama + modelo, Whisper (faster-whisper o mlx-whisper; en NVIDIA, con cuBLAS/cuDNN) y VoiceStudio; guarda `~/.jarvis-local/minha-maquina.json` con la etiqueta del cerebro y el Python del kit | ⚙️ |
+| 3 | Instalar los 3 motores | El mismo comando sin `--simular`: Ollama + modelo, Whisper (faster-whisper o mlx-whisper; en NVIDIA, con cuBLAS/cuDNN) y VoiceStudio; guarda `~/.arckhe-jarvis-local/minha-maquina.json` con la etiqueta del cerebro y el Python del kit | ⚙️ |
 | 4 | Crear la voz | En VoiceStudio: instala el motor **VoxCPM2** (habla portugués, Apache-2.0) y clona TU voz en un perfil llamado **Jarvis** (10–20 s, sin eco) | 🙋 |
 | 5 | Verificar | `python3 instalar/verificar.py` → cerebro ✓ (con el tiempo de respuesta), oídos ✓, voz ✓ | ⚙️ |
 | 6 | Construir | Abre Claude Code (o Codex) en una carpeta vacía y pega los prompts **01 → 08** en orden, uno a la vez; espera a que cada uno termine y demuestre que funciona | 🧠 |

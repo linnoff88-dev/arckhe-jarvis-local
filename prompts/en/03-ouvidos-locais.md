@@ -1,6 +1,6 @@
 # Prompt 03 · Local Ears
 
-> Before: `faster-whisper` (Linux/Windows, uses the NVIDIA GPU) or `mlx-whisper` (Mac Apple Silicon) installed in the kit’s Python environment (`~/.jarvis-local/venv`) — the installer already handles this. The server must run with that Python (the `iniciar.sh` from prompt 01).
+> Before: `faster-whisper` (Linux/Windows, uses the NVIDIA GPU) or `mlx-whisper` (Mac Apple Silicon) installed in the kit’s Python environment (`~/.arckhe-jarvis-local/venv`) — the installer already handles this. The server must run with that Python (the `iniciar.sh` from prompt 01).
 
 ```text
 Give the assistant running on this machine ears. Do not use the browser’s speech recognition in this project: it sends audio to the cloud.

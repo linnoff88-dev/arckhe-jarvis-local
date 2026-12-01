@@ -1,8 +1,8 @@
 ï»¿# Jarvis Local ê¢â¬â seu assistente de voz 100% na sua mêÂ¡quina
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -51,7 +51,7 @@ Tabela completa (gpt-oss:20b, gemma4:26b-a4b, llama4:scout, qwen3.5:122b-a10bê�
 | 0 | PrêÂ©-requisitos | Python 3.10+ e curl; no Ubuntu/Debian `sudo apt install -y python3-venv curl` (o instalador confere e avisa) | ê°Å¸â¢â¹ |
 | 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/jarvis-local.git && cd jarvis-local` | ê¢Å¡â¢ê¯Â¸Â |
 | 2 | Simular a instalaêÂ§êÂ£o | `bash instalar/instalar.sh --simular` (Mac/Linux) ou `powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1 -Simular` (Windows): mostra a GPU, a memêÂ³ria e o modelo escolhido, sem instalar nada | ê¢Å¡â¢ê¯Â¸Â |
-| 3 | Instalar os 3 motores | o mesmo comando sem `--simular`: Ollama + modelo, Whisper (faster-whisper ou mlx-whisper; na NVIDIA, com cuBLAS/cuDNN) e VoiceStudio; grava `~/.jarvis-local/minha-maquina.json` com a tag do cêÂ©rebro e o Python do kit | ê¢Å¡â¢ê¯Â¸Â |
+| 3 | Instalar os 3 motores | o mesmo comando sem `--simular`: Ollama + modelo, Whisper (faster-whisper ou mlx-whisper; na NVIDIA, com cuBLAS/cuDNN) e VoiceStudio; grava `~/.arckhe-jarvis-local/minha-maquina.json` com a tag do cêÂ©rebro e o Python do kit | ê¢Å¡â¢ê¯Â¸Â |
 | 4 | Criar a voz | no VoiceStudio: instale o motor **VoxCPM2** (fala portuguêÂªs, Apache-2.0) e clone a SUA voz num perfil chamado **Jarvis** (10ê¢â¬â20 s, sem eco) | ê°Å¸â¢â¹ |
 | 5 | Verificar | `python3 instalar/verificar.py` ê¢â â cêÂ©rebro ê¢Åâ (com o tempo de resposta), ouvidos ê¢Åâ, voz ê¢Åâ | ê¢Å¡â¢ê¯Â¸Â |
 | 6 | Construir | abra o Claude Code (ou Codex) numa pasta vazia e cole os prompts **01 ê¢â â 08** em ordem, um por vez, esperando cada um terminar e se provar | ê°Å¸Â§Â  |
@@ -103,6 +103,6 @@ Feito pelo **[ARCKHÉ AI](https://ARCKHÉ AI)**.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

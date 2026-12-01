@@ -45,7 +45,7 @@ Full table (gpt-oss:20b, gemma4:26b-a4b, llama4:scout, qwen3.5:122b-a10b…) in 
 | 0 | Prerequisites | Python 3.10+ and curl; on Ubuntu/Debian, `sudo apt install -y python3-venv curl` (the installer checks and notifies you) | 🙋 |
 | 1 | Download the kit | `git clone https://github.com/linnoff88-dev/jarvis-local.git && cd jarvis-local` | ⚙️ |
 | 2 | Simulate the installation | `bash instalar/instalar.sh --simular` (Mac/Linux) or `powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1 -Simular` (Windows): shows the GPU, memory, and selected model without installing anything | ⚙️ |
-| 3 | Install the 3 engines | Same command without `--simular`: Ollama + model, Whisper (faster-whisper or mlx-whisper; with cuBLAS/cuDNN on NVIDIA), and VoiceStudio; saves `~/.jarvis-local/minha-maquina.json` with the brain tag and kit Python | ⚙️ |
+| 3 | Install the 3 engines | Same command without `--simular`: Ollama + model, Whisper (faster-whisper or mlx-whisper; with cuBLAS/cuDNN on NVIDIA), and VoiceStudio; saves `~/.arckhe-jarvis-local/minha-maquina.json` with the brain tag and kit Python | ⚙️ |
 | 4 | Create the voice | In VoiceStudio: install the **VoxCPM2** engine (speaks Portuguese, Apache-2.0) and clone YOUR voice in a profile called **Jarvis** (10–20 s, no echo) | 🙋 |
 | 5 | Verify | `python3 instalar/verificar.py` → brain ✓ (with response time), ears ✓, voice ✓ | ⚙️ |
 | 6 | Build | Open Claude Code (or Codex) in an empty folder and paste prompts **01 → 08** in order, one at a time, waiting for each to finish and prove itself | 🧠 |

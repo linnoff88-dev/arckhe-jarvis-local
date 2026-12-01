@@ -2,13 +2,13 @@
 
 > Cole no Claude Code (ou Codex) aberto numa pasta vazia, por exemplo `~/meu-jarvis`.
 > Antes, rode `python3 instalar/verificar.py` (na pasta do kit) e confirme que o cérebro (Ollama) está ✓.
-> A tag do cérebro e o caminho do Python do kit estêo em `~/.jarvis-local/minha-maquina.json` (gravado pelo instalador).
+> A tag do cérebro e o caminho do Python do kit estêo em `~/.arckhe-jarvis-local/minha-maquina.json` (gravado pelo instalador).
 > Troque o que está entre colchetes. O resto, cole inteiro.
 
 ```text
 Quero um assistente pessoal que roda 100% na minha máquina. Nesta primeira etapa, monte a base inteira de uma vez e só me diga que terminou depois de subir e testar.
 
-PYTHON: rode tudo deste projeto com [o "python" de ~/.jarvis-local/minha-maquina.json, ex.: ~/.jarvis-local/venv/bin/python] — é ali que o instalador pôs o Whisper. Crie um iniciar.sh (e iniciar.bat no Windows) que sobe o servidor com esse Python; no Linux com NVIDIA, o iniciar.sh exporta antes o LD_LIBRARY_PATH com as pastas lib dos pacotes nvidia.cublas e nvidia.cudnn desse venv.
+PYTHON: rode tudo deste projeto com [o "python" de ~/.arckhe-jarvis-local/minha-maquina.json, ex.: ~/.arckhe-jarvis-local/venv/bin/python] — é ali que o instalador pôs o Whisper. Crie um iniciar.sh (e iniciar.bat no Windows) que sobe o servidor com esse Python; no Linux com NVIDIA, o iniciar.sh exporta antes o LD_LIBRARY_PATH com as pastas lib dos pacotes nvidia.cublas e nvidia.cudnn desse venv.
 
 MINHAS NOTAS: [caminho completo da pasta com meus arquivos .md — ou escreva "nêo tenho notas; crie 30 notas de exemplo sobre um pequeno negócio em ./notas"]
 

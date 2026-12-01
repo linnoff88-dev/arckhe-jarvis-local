@@ -1,6 +1,6 @@
 # Prompt 03 · Los oídos locales
 
-> Antes: `faster-whisper` (Linux/Windows, usa la tarjeta NVIDIA) o `mlx-whisper` (Mac Apple Silicon) instalado en el Python del kit (`~/.jarvis-local/venv`) — el instalador ya se encarga de eso. El servidor debe ejecutarse con ese Python (el `iniciar.sh` del prompt 01).
+> Antes: `faster-whisper` (Linux/Windows, usa la tarjeta NVIDIA) o `mlx-whisper` (Mac Apple Silicon) instalado en el Python del kit (`~/.arckhe-jarvis-local/venv`) — el instalador ya se encarga de eso. El servidor debe ejecutarse con ese Python (el `iniciar.sh` del prompt 01).
 
 ```text
 Dale oídos al asistente que se ejecuta en esta máquina. Nada de reconocimiento de voz del navegador en este proyecto: envía el audio a la nube.

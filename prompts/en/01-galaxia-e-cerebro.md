@@ -2,13 +2,13 @@
 
 > Paste into Claude Code (or Codex) opened in an empty folder, for example `~/my-jarvis`.
 > First, run `python3 instalar/verificar.py` (in the kit folder) and confirm the brain (Ollama) shows ✓.
-> The brain tag and the kit’s Python path are in `~/.jarvis-local/minha-maquina.json` (written by the installer).
+> The brain tag and the kit’s Python path are in `~/.arckhe-jarvis-local/minha-maquina.json` (written by the installer).
 > Replace the text in brackets. Paste everything else as is.
 
 ```text
 I want a personal assistant that runs 100% on my machine. In this first step, build the entire foundation at once, and only tell me you’re done after starting it and testing it.
 
-PYTHON: Run everything in this project with [the "python" from ~/.jarvis-local/minha-maquina.json, e.g., ~/.jarvis-local/venv/bin/python] — that’s where the installer put Whisper. Create an iniciar.sh (and iniciar.bat on Windows) that starts the server with this Python; on Linux with NVIDIA, iniciar.sh must first export LD_LIBRARY_PATH with the lib directories from the nvidia.cublas and nvidia.cudnn packages in this venv.
+PYTHON: Run everything in this project with [the "python" from ~/.arckhe-jarvis-local/minha-maquina.json, e.g., ~/.arckhe-jarvis-local/venv/bin/python] — that’s where the installer put Whisper. Create an iniciar.sh (and iniciar.bat on Windows) that starts the server with this Python; on Linux with NVIDIA, iniciar.sh must first export LD_LIBRARY_PATH with the lib directories from the nvidia.cublas and nvidia.cudnn packages in this venv.
 
 MY NOTES: [full path to the folder with my .md files — or write "I don't have notes; create 30 sample notes about a small business in ./notas"]
 

@@ -205,7 +205,7 @@
     <div class="bar"><span class="m">96–128 GB</span><span class="t"><i style="width:80%"></i></span><code>gpt-oss:120b · 65 GB</code></div>
     <div class="bar"><span class="m">128 GB+</span><span class="t"><i style="width:100%"></i></span><code>qwen3.5:122b-a10b · 81 GB · à mêo</code></div>
   </div>
-  <p class="mut" style="margin-top:14px;font-size:.9rem">Também cabem: <code>gpt-oss:20b</code> (14 GB, rápido), <code>gemma4:26b-a4b</code> (16–19 GB), <code>llama4:scout</code> (67 GB). Tags terminadas em <code>-cloud</code> rodam na nuvem do Ollama: o instalador recusa. Tabela completa em <a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/MODELOS.md" target="_blank" rel="noopener">MODELOS.md</a>.</p>
+  <p class="mut" style="margin-top:14px;font-size:.9rem">Também cabem: <code>gpt-oss:20b</code> (14 GB, rápido), <code>gemma4:26b-a4b</code> (16–19 GB), <code>llama4:scout</code> (67 GB). Tags terminadas em <code>-cloud</code> rodam na nuvem do Ollama: o instalador recusa. Tabela completa em <a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/MODELOS.md" target="_blank" rel="noopener">MODELOS.md</a>.</p>
 </div></section>
 
 <section id="fluxo"><div class="wrap">
@@ -275,7 +275,7 @@
 <pre><span class="k">bash instalar/instalar.sh</span>                  <span class="c"># Mac ou Linux</span>
 <span class="k">bash instalar/instalar.sh --modelo gemma4:12b</span>  <span class="c"># forçar um modelo</span>
 <span class="k">powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1</span>  <span class="c"># Windows</span></pre>
-    <p>Na placa NVIDIA ele também instala as bibliotecas CUDA do Whisper (cuBLAS e cuDNN). No fim, grava em <code>~/.jarvis-local/minha-maquina.json</code> a tag do cérebro e o Python que os prompts vêo usar.</p>
+    <p>Na placa NVIDIA ele também instala as bibliotecas CUDA do Whisper (cuBLAS e cuDNN). No fim, grava em <code>~/.arckhe-jarvis-local/minha-maquina.json</code> a tag do cérebro e o Python que os prompts vêo usar.</p>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
@@ -292,7 +292,7 @@
 
   <div class="step"><div class="b">6</div><div>
     <h3>Construa com os prompts</h3>
-    <p>Abra o Claude Code (ou o Codex) numa pasta vazia e cole os prompts <b>01 → 08</b> em ordem, um por vez, esperando cada um terminar e se provar. No prompt 01, preencha a tag do cérebro e o Python com o que está em <code>~/.jarvis-local/minha-maquina.json</code>.</p>
+    <p>Abra o Claude Code (ou o Codex) numa pasta vazia e cole os prompts <b>01 → 08</b> em ordem, um por vez, esperando cada um terminar e se provar. No prompt 01, preencha a tag do cérebro e o Python com o que está em <code>~/.arckhe-jarvis-local/minha-maquina.json</code>.</p>
 <pre><span class="k">mkdir ~/meu-jarvis && cd ~/meu-jarvis && claude</span>
 <span class="c"># cole o conteúdo de prompts/01-galaxia-e-cerebro.md</span></pre>
   </div></div>
@@ -316,14 +316,14 @@
   <h2>O que cada prompt constrói</h2>
   <p class="sub">Cada prompt é um pedido completo: o que construir, as regras que tem de respeitar e como provar que funciona. Troque só o que está entre colchetes.</p>
   <div class="grid g4">
-    <div class="card pcard"><span class="num">01</span><h3>Galáxia e cérebro</h3><p>Galáxia 3D das suas notas + perguntas respondidas pelo modelo local.</p><a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/prompts/01-galaxia-e-cerebro.md" target="_blank" rel="noopener">abrir →</a></div>
-    <div class="card pcard"><span class="num">02</span><h3>Voz clonada</h3><p>Cada resposta falada na sua voz, em blocos de frases inteiras.</p><a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/prompts/02-voz-clonada.md" target="_blank" rel="noopener">abrir →</a></div>
-    <div class="card pcard"><span class="num">03</span><h3>Ouvidos locais</h3><p>"Jarvis" para chamar, "para" para interromper, áudio que nêo sai da sala.</p><a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/prompts/03-ouvidos-locais.md" target="_blank" rel="noopener">abrir →</a></div>
-    <div class="card pcard"><span class="num">04</span><h3>Personalidade enxuta</h3><p>Um personagem que cabe num modelo pequeno, com prompt curto e rápido.</p><a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/prompts/04-personalidade-enxuta.md" target="_blank" rel="noopener">abrir →</a></div>
-    <div class="card pcard"><span class="num">05</span><h3>Memória que cresce</h3><p>"Anota que…" vira nota nova na galáxia, ao vivo.</p><a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/prompts/05-memoria-que-cresce.md" target="_blank" rel="noopener">abrir →</a></div>
-    <div class="card pcard"><span class="num">06</span><h3>Trocar de cérebro</h3><p>Local, grande ou nuvem (opcional), por voz, com selo na tela.</p><a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/prompts/06-troca-de-cerebro.md" target="_blank" rel="noopener">abrir →</a></div>
-    <div class="card pcard"><span class="num">07</span><h3>O verificador</h3><p>Testa tudo de verdade e mede o tempo da sua máquina.</p><a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/prompts/07-verificador-de-latencia.md" target="_blank" rel="noopener">abrir →</a></div>
-    <div class="card pcard"><span class="num">08</span><h3>Teste sem internet</h3><p>Prova que nada sai da máquina, com o Wi-Fi desligado.</p><a href="https://github.com/linnoff88-dev/jarvis-local/blob/main/prompts/08-teste-sem-internet.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">01</span><h3>Galáxia e cérebro</h3><p>Galáxia 3D das suas notas + perguntas respondidas pelo modelo local.</p><a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/prompts/01-galaxia-e-cerebro.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">02</span><h3>Voz clonada</h3><p>Cada resposta falada na sua voz, em blocos de frases inteiras.</p><a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/prompts/02-voz-clonada.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">03</span><h3>Ouvidos locais</h3><p>"Jarvis" para chamar, "para" para interromper, áudio que nêo sai da sala.</p><a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/prompts/03-ouvidos-locais.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">04</span><h3>Personalidade enxuta</h3><p>Um personagem que cabe num modelo pequeno, com prompt curto e rápido.</p><a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/prompts/04-personalidade-enxuta.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">05</span><h3>Memória que cresce</h3><p>"Anota que…" vira nota nova na galáxia, ao vivo.</p><a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/prompts/05-memoria-que-cresce.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">06</span><h3>Trocar de cérebro</h3><p>Local, grande ou nuvem (opcional), por voz, com selo na tela.</p><a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/prompts/06-troca-de-cerebro.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">07</span><h3>O verificador</h3><p>Testa tudo de verdade e mede o tempo da sua máquina.</p><a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/prompts/07-verificador-de-latencia.md" target="_blank" rel="noopener">abrir →</a></div>
+    <div class="card pcard"><span class="num">08</span><h3>Teste sem internet</h3><p>Prova que nada sai da máquina, com o Wi-Fi desligado.</p><a href="https://github.com/linnoff88-dev/arckhe-jarvis-local/blob/main/prompts/08-teste-sem-internet.md" target="_blank" rel="noopener">abrir →</a></div>
   </div>
 </div></section>
 

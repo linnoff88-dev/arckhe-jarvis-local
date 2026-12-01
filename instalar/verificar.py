@@ -2,7 +2,7 @@
 """Jarvis Local — verifica os 3 motores (cérebro, ouvidos, voz) sem instalar nada.
 
 Uso: python3 instalar/verificar.py [--modelo TAG] [--sem-teste-chat]
-Lê ~/.jarvis-local/minha-maquina.json (gravado pelo instalador) quando existe.
+Lê ~/.arckhe-jarvis-local/minha-maquina.json (gravado pelo instalador) quando existe.
 Sai com código 1 se o cérebro falhar; voz e ouvidos ausentes sêo só aviso.
 """
 import argparse, json, os, platform, shutil, subprocess, sys, time, urllib.request
