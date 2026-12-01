@@ -1,6 +1,6 @@
 # Jarvis Local — tu asistente de voz 100% en tu máquina
 
-[![Jarvis Local](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Jarvis Local](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jarvis-local/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Jarvis Local es un kit abierto de ARCKHÉ para crear un asistente personal al qu
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-jarvis-local/guia/es/**
 
 🎬 Video: https://www.youtube.com/shorts/dCPinV8Djn0
 
@@ -43,7 +43,7 @@ Tabla completa (gpt-oss:20b, gemma4:26b-a4b, llama4:scout, qwen3.5:122b-a10b…)
 | # | Paso | Comando / qué sucede | Quién |
 |---|---|---|---|
 | 0 | Requisitos previos | Python 3.10+ y curl; en Ubuntu/Debian, `sudo apt install -y python3-venv curl` (el instalador lo comprueba y avisa) | 🙋 |
-| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/jarvis-local.git && cd jarvis-local` | ⚙️ |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-jarvis-local.git && cd jarvis-local` | ⚙️ |
 | 2 | Simular la instalación | `bash instalar/instalar.sh --simular` (Mac/Linux) o `powershell -ExecutionPolicy Bypass -File instalar\instalar.ps1 -Simular` (Windows): muestra la GPU, la memoria y el modelo elegido, sin instalar nada | ⚙️ |
 | 3 | Instalar los 3 motores | El mismo comando sin `--simular`: Ollama + modelo, Whisper (faster-whisper o mlx-whisper; en NVIDIA, con cuBLAS/cuDNN) y VoiceStudio; guarda `~/.arckhe-jarvis-local/minha-maquina.json` con la etiqueta del cerebro y el Python del kit | ⚙️ |
 | 4 | Crear la voz | En VoiceStudio: instala el motor **VoxCPM2** (habla portugués, Apache-2.0) y clona TU voz en un perfil llamado **Jarvis** (10–20 s, sin eco) | 🙋 |
