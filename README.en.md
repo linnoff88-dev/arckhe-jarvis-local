@@ -92,4 +92,4 @@ MIT — see [LICENSE](LICENSE). The models and VoiceStudio have their own licens
 
 ---
 
-Made by **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+Made by **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
