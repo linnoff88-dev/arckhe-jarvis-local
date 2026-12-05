@@ -1,6 +1,6 @@
 # Jarvis Local — your 100% on-device voice assistant
 
-[![Jarvis Local](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jarvis-local/guia/en/)
+[![Jarvis Local](https://linnoff88-dev.github.io/arckhe-jarvis-local/guia/)](https://linnoff88-dev.github.io/arckhe-jarvis-local/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

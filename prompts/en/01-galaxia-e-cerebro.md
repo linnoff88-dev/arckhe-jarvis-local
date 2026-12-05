@@ -14,7 +14,7 @@ MY NOTES: [full path to the folder with my .md files — or write "I don't have 
 
 1. INDEXER — indexar.py, Python 3 using only the standard library. Read all .md files from the notes folder and write painel/grafo.js with `const GRAFO = {nos: [...], ligacoes: [...]}`. Each node: title (filename), group (parent folder), a snippet of ~700 characters, and a numeric id equal to its position in the list. Two notes are linked when one mentions the other’s title or they share a [[link]].
 
-2. PANEL — painel/index.html, a single page, no npm and no build step. Use the 3d-force-graph library via CDN with a FIXED version (prompt 08 brings it into the project). CARCKHÉtic look: black background, star field, nodes glowing in their group’s color, slow rotation when idle. Clicking a node flies the camera to it, lights up its neighbors, and opens a side panel with the snippet.
+2. PANEL — painel/index.html, a single page, no npm and no build step. Use the 3d-force-graph library via CDN with a FIXED version (prompt 08 brings it into the project). Cinematic look: black background, star field, nodes glowing in their group’s color, slow rotation when idle. Clicking a node flies the camera to it, lights up its neighbors, and opens a side panel with the snippet.
 
 3. SERVER — servidor.py on port 4700, bound to 127.0.0.1, serving ONLY the painel/ folder. Create config.json in the PROJECT ROOT (never inside painel/):
    {"cerebro": {"base_url": "http://localhost:11434/v1", "modelo": "[installer tag, e.g., qwen3.5:9b]", "api_key": "ollama", "extra_body": {"reasoning_effort": "none"}}}

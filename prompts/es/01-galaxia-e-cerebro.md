@@ -14,7 +14,7 @@ MIS NOTAS: [ruta completa de la carpeta con mis archivos .md — o escribe "no t
 
 1. INDEXADOR — indexar.py, solo Python 3 y la biblioteca estándar. Lee todos los .md de la carpeta de notas y guarda painel/grafo.js con `const GRAFO = {nos: [...], ligacoes: [...]}`. Cada nodo: título (nombre del archivo), grupo (carpeta principal), un fragmento de ~700 caracteres y un id numérico igual a su posición en la lista. Dos notas se conectan cuando una cita el título de la otra o cuando comparten un [[enlace]].
 
-2. PANEL — painel/index.html, página única, sin npm ni build. Usa la biblioteca 3d-force-graph por CDN con la versión FIJA (el prompt 08 la incorpora al proyecto). Visual cARCKHÉtográfica: fondo negro, campo de estrellas, nodos que brillan según el color del grupo, rotación lenta cuando está inactivo. Al hacer clic en un nodo, la cámara vuela hasta él, ilumina sus vecinos y abre un panel lateral con el fragmento.
+2. PANEL — painel/index.html, página única, sin npm ni build. Usa la biblioteca 3d-force-graph por CDN con la versión FIJA (el prompt 08 la incorpora al proyecto). Visual cinematográfica: fondo negro, campo de estrellas, nodos que brillan según el color del grupo, rotación lenta cuando está inactivo. Al hacer clic en un nodo, la cámara vuela hasta él, ilumina sus vecinos y abre un panel lateral con el fragmento.
 
 3. SERVIDOR — servidor.py en el puerto 4700, enlazado a 127.0.0.1, sirviendo SOLO la carpeta painel/. Crea config.json en la RAÍZ del proyecto (nunca dentro de painel/):
    {"cerebro": {"base_url": "http://localhost:11434/v1", "modelo": "[etiqueta del instalador, p. ej.: qwen3.5:9b]", "api_key": "ollama", "extra_body": {"reasoning_effort": "none"}}}
